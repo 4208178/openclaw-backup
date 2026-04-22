@@ -1,0 +1,66 @@
+# OpenClaw Backup .gitignore
+
+# 敏感信息 - 不要上传
+*.key
+*.pem
+*.crt
+*.env
+.env.local
+.env.*.local
+*secret*
+*token*
+*password*
+
+# OpenClaw 运行时文件
+openclaw.json
+openclaw.json.*
+*.bak
+*.clobbered
+*.working
+exec-approvals.json
+update-check.json
+
+# 日志文件
+logs/*.log
+logs/*.json
+*.sqlite
+*.sqlite-*
+*.wal
+*.shm
+
+# 账户信息
+openclaw-weixin/accounts/*.json
+devices/*.json
+identity/*.json
+
+# 会话数据
+agents/*/sessions/*.jsonl
+agents/*/sessions/*.lock
+sessions.json
+
+# 记忆和向量数据库
+memory/*.sqlite
+memory/*.sqlite-*
+
+# 扩展和 node_modules（可以重新安装）
+extensions/
+node_modules/
+
+# 临时文件
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 备份文件
+backups/
+*.zip
+*.tar.gz
+
+# claude-code-haha 项目（单独备份）
+claude-code-haha/
+
+# 报告输出
+reports/
