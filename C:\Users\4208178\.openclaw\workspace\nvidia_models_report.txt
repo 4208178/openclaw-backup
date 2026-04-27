@@ -1,0 +1,160 @@
+================================================================================
+  NVIDIA API 可用模型测试报告
+  生成时间: 
+  测试者: 田芯管家
+================================================================================
+
+生成时间：2026-04-27 10:42:51
+
+共发现 135 个可用模型：
+
+序号    模型 ID                                         名称                             上下文        状态      
+----------------------------------------------------------------------------------------------------
+1     01-ai/yi-large                                01-ai/yi-large                 N/A        active  
+2     abacusai/dracarys-llama-3.1-70b-instruct      abacusai/dracarys-llama-3...   N/A        active  
+3     adept/fuyu-8b                                 adept/fuyu-8b                  N/A        active  
+4     ai21labs/jamba-1.5-large-instruct             ai21labs/jamba-1.5-large-...   N/A        active  
+5     aisingapore/sea-lion-7b-instruct              aisingapore/sea-lion-7b-i...   N/A        active  
+6     baai/bge-m3                                   baai/bge-m3                    N/A        active  
+7     bigcode/starcoder2-15b                        bigcode/starcoder2-15b         N/A        active  
+8     bytedance/seed-oss-36b-instruct               bytedance/seed-oss-36b-in...   N/A        active  
+9     databricks/dbrx-instruct                      databricks/dbrx-instruct       N/A        active  
+10    deepseek-ai/deepseek-coder-6.7b-instruct      deepseek-ai/deepseek-code...   N/A        active  
+11    deepseek-ai/deepseek-v3.1-terminus            deepseek-ai/deepseek-v3.1...   N/A        active  
+12    deepseek-ai/deepseek-v3.2                     deepseek-ai/deepseek-v3.2      N/A        active  
+13    deepseek-ai/deepseek-v4-flash                 deepseek-ai/deepseek-v4-f...   N/A        active  
+14    deepseek-ai/deepseek-v4-pro                   deepseek-ai/deepseek-v4-pro    N/A        active  
+15    google/codegemma-1.1-7b                       google/codegemma-1.1-7b        N/A        active  
+16    google/codegemma-7b                           google/codegemma-7b            N/A        active  
+17    google/deplot                                 google/deplot                  N/A        active  
+18    google/gemma-2-2b-it                          google/gemma-2-2b-it           N/A        active  
+19    google/gemma-2b                               google/gemma-2b                N/A        active  
+20    google/gemma-3-12b-it                         google/gemma-3-12b-it          N/A        active  
+21    google/gemma-3-27b-it                         google/gemma-3-27b-it          N/A        active  
+22    google/gemma-3-4b-it                          google/gemma-3-4b-it           N/A        active  
+23    google/gemma-3n-e2b-it                        google/gemma-3n-e2b-it         N/A        active  
+24    google/gemma-3n-e4b-it                        google/gemma-3n-e4b-it         N/A        active  
+25    google/gemma-4-31b-it                         google/gemma-4-31b-it          N/A        active  
+26    google/recurrentgemma-2b                      google/recurrentgemma-2b       N/A        active  
+27    ibm/granite-3.0-3b-a800m-instruct             ibm/granite-3.0-3b-a800m-...   N/A        active  
+28    ibm/granite-3.0-8b-instruct                   ibm/granite-3.0-8b-instruct    N/A        active  
+29    ibm/granite-34b-code-instruct                 ibm/granite-34b-code-inst...   N/A        active  
+30    ibm/granite-8b-code-instruct                  ibm/granite-8b-code-instruct   N/A        active  
+31    meta/codellama-70b                            meta/codellama-70b             N/A        active  
+32    meta/llama-3.1-405b-instruct                  meta/llama-3.1-405b-instruct   N/A        active  
+33    meta/llama-3.1-70b-instruct                   meta/llama-3.1-70b-instruct    N/A        active  
+34    meta/llama-3.1-8b-instruct                    meta/llama-3.1-8b-instruct     N/A        active  
+35    meta/llama-3.2-11b-vision-instruct            meta/llama-3.2-11b-vision...   N/A        active  
+36    meta/llama-3.2-1b-instruct                    meta/llama-3.2-1b-instruct     N/A        active  
+37    meta/llama-3.2-3b-instruct                    meta/llama-3.2-3b-instruct     N/A        active  
+38    meta/llama-3.2-90b-vision-instruct            meta/llama-3.2-90b-vision...   N/A        active  
+39    meta/llama-3.3-70b-instruct                   meta/llama-3.3-70b-instruct    N/A        active  
+40    meta/llama-4-maverick-17b-128e-instruct       meta/llama-4-maverick-17b...   N/A        active  
+41    meta/llama-guard-4-12b                        meta/llama-guard-4-12b         N/A        active  
+42    meta/llama2-70b                               meta/llama2-70b                N/A        active  
+43    microsoft/kosmos-2                            microsoft/kosmos-2             N/A        active  
+44    microsoft/phi-3-vision-128k-instruct          microsoft/phi-3-vision-12...   N/A        active  
+45    microsoft/phi-3.5-moe-instruct                microsoft/phi-3.5-moe-ins...   N/A        active  
+46    microsoft/phi-4-mini-instruct                 microsoft/phi-4-mini-inst...   N/A        active  
+47    microsoft/phi-4-multimodal-instruct           microsoft/phi-4-multimoda...   N/A        active  
+48    minimaxai/minimax-m2.5                        minimaxai/minimax-m2.5         N/A        active  
+49    minimaxai/minimax-m2.7                        minimaxai/minimax-m2.7         N/A        active  
+50    mistralai/codestral-22b-instruct-v0.1         mistralai/codestral-22b-i...   N/A        active  
+51    mistralai/devstral-2-123b-instruct-2512       mistralai/devstral-2-123b...   N/A        active  
+52    mistralai/magistral-small-2506                mistralai/magistral-small...   N/A        active  
+53    mistralai/ministral-14b-instruct-2512         mistralai/ministral-14b-i...   N/A        active  
+54    mistralai/mistral-7b-instruct-v0.3            mistralai/mistral-7b-inst...   N/A        active  
+55    mistralai/mistral-large                       mistralai/mistral-large        N/A        active  
+56    mistralai/mistral-large-2-instruct            mistralai/mistral-large-2...   N/A        active  
+57    mistralai/mistral-large-3-675b-instruct-...   mistralai/mistral-large-3...   N/A        active  
+58    mistralai/mistral-medium-3-instruct           mistralai/mistral-medium-...   N/A        active  
+59    mistralai/mistral-nemotron                    mistralai/mistral-nemotron     N/A        active  
+60    mistralai/mistral-small-4-119b-2603           mistralai/mistral-small-4...   N/A        active  
+61    mistralai/mixtral-8x22b-instruct-v0.1         mistralai/mixtral-8x22b-i...   N/A        active  
+62    mistralai/mixtral-8x22b-v0.1                  mistralai/mixtral-8x22b-v0.1   N/A        active  
+63    mistralai/mixtral-8x7b-instruct-v0.1          mistralai/mixtral-8x7b-in...   N/A        active  
+64    moonshotai/kimi-k2-instruct                   moonshotai/kimi-k2-instruct    N/A        active  
+65    moonshotai/kimi-k2-instruct-0905              moonshotai/kimi-k2-instru...   N/A        active  
+66    moonshotai/kimi-k2-thinking                   moonshotai/kimi-k2-thinking    N/A        active  
+67    moonshotai/kimi-k2.5                          moonshotai/kimi-k2.5           N/A        active  
+68    nv-mistralai/mistral-nemo-12b-instruct        nv-mistralai/mistral-nemo...   N/A        active  
+69    nvidia/ai-synthetic-video-detector            nvidia/ai-synthetic-video...   N/A        active  
+70    nvidia/cosmos-reason2-8b                      nvidia/cosmos-reason2-8b       N/A        active  
+71    nvidia/embed-qa-4                             nvidia/embed-qa-4              N/A        active  
+72    nvidia/gliner-pii                             nvidia/gliner-pii              N/A        active  
+73    nvidia/ising-calibration-1-35b-a3b            nvidia/ising-calibration-...   N/A        active  
+74    nvidia/llama-3.1-nemoguard-8b-content-sa...   nvidia/llama-3.1-nemoguar...   N/A        active  
+75    nvidia/llama-3.1-nemoguard-8b-topic-control   nvidia/llama-3.1-nemoguar...   N/A        active  
+76    nvidia/llama-3.1-nemotron-51b-instruct        nvidia/llama-3.1-nemotron...   N/A        active  
+77    nvidia/llama-3.1-nemotron-70b-instruct        nvidia/llama-3.1-nemotron...   N/A        active  
+78    nvidia/llama-3.1-nemotron-nano-8b-v1          nvidia/llama-3.1-nemotron...   N/A        active  
+79    nvidia/llama-3.1-nemotron-nano-vl-8b-v1       nvidia/llama-3.1-nemotron...   N/A        active  
+80    nvidia/llama-3.1-nemotron-safety-guard-8...   nvidia/llama-3.1-nemotron...   N/A        active  
+81    nvidia/llama-3.1-nemotron-ultra-253b-v1       nvidia/llama-3.1-nemotron...   N/A        active  
+82    nvidia/llama-3.2-nemoretriever-1b-vlm-em...   nvidia/llama-3.2-nemoretr...   N/A        active  
+83    nvidia/llama-3.2-nemoretriever-300m-embe...   nvidia/llama-3.2-nemoretr...   N/A        active  
+84    nvidia/llama-3.2-nv-embedqa-1b-v1             nvidia/llama-3.2-nv-embed...   N/A        active  
+85    nvidia/llama-3.2-nv-embedqa-1b-v2             nvidia/llama-3.2-nv-embed...   N/A        active  
+86    nvidia/llama-3.3-nemotron-super-49b-v1        nvidia/llama-3.3-nemotron...   N/A        active  
+87    nvidia/llama-3.3-nemotron-super-49b-v1.5      nvidia/llama-3.3-nemotron...   N/A        active  
+88    nvidia/llama-nemotron-embed-1b-v2             nvidia/llama-nemotron-emb...   N/A        active  
+89    nvidia/llama-nemotron-embed-vl-1b-v2          nvidia/llama-nemotron-emb...   N/A        active  
+90    nvidia/llama3-chatqa-1.5-70b                  nvidia/llama3-chatqa-1.5-70b   N/A        active  
+91    nvidia/mistral-nemo-minitron-8b-8k-instruct   nvidia/mistral-nemo-minit...   N/A        active  
+92    nvidia/nemoretriever-parse                    nvidia/nemoretriever-parse     N/A        active  
+93    nvidia/nemotron-3-content-safety              nvidia/nemotron-3-content...   N/A        active  
+94    nvidia/nemotron-3-nano-30b-a3b                nvidia/nemotron-3-nano-30...   N/A        active  
+95    nvidia/nemotron-3-super-120b-a12b             nvidia/nemotron-3-super-1...   N/A        active  
+96    nvidia/nemotron-3-super-120b-a12b             nvidia/nemotron-3-super-1...   N/A        active  
+97    nvidia/nemotron-4-340b-instruct               nvidia/nemotron-4-340b-in...   N/A        active  
+98    nvidia/nemotron-4-340b-reward                 nvidia/nemotron-4-340b-re...   N/A        active  
+99    nvidia/nemotron-content-safety-reasoning-4b   nvidia/nemotron-content-s...   N/A        active  
+100   nvidia/nemotron-mini-4b-instruct              nvidia/nemotron-mini-4b-i...   N/A        active  
+101   nvidia/nemotron-nano-12b-v2-vl                nvidia/nemotron-nano-12b-...   N/A        active  
+102   nvidia/nemotron-nano-3-30b-a3b                nvidia/nemotron-nano-3-30...   N/A        active  
+103   nvidia/nemotron-parse                         nvidia/nemotron-parse          N/A        active  
+104   nvidia/neva-22b                               nvidia/neva-22b                N/A        active  
+105   nvidia/nv-embed-v1                            nvidia/nv-embed-v1             N/A        active  
+106   nvidia/nv-embedcode-7b-v1                     nvidia/nv-embedcode-7b-v1      N/A        active  
+107   nvidia/nv-embedqa-e5-v5                       nvidia/nv-embedqa-e5-v5        N/A        active  
+108   nvidia/nv-embedqa-mistral-7b-v2               nvidia/nv-embedqa-mistral...   N/A        active  
+109   nvidia/nvclip                                 nvidia/nvclip                  N/A        active  
+110   nvidia/nvidia-nemotron-nano-9b-v2             nvidia/nvidia-nemotron-na...   N/A        active  
+111   nvidia/riva-translate-4b-instruct             nvidia/riva-translate-4b-...   N/A        active  
+112   nvidia/riva-translate-4b-instruct-v1.1        nvidia/riva-translate-4b-...   N/A        active  
+113   openai/gpt-oss-120b                           openai/gpt-oss-120b            N/A        active  
+114   openai/gpt-oss-120b                           openai/gpt-oss-120b            N/A        active  
+115   openai/gpt-oss-20b                            openai/gpt-oss-20b             N/A        active  
+116   openai/gpt-oss-20b                            openai/gpt-oss-20b             N/A        active  
+117   qwen/qwen2.5-coder-32b-instruct               qwen/qwen2.5-coder-32b-in...   N/A        active  
+118   qwen/qwen3-coder-480b-a35b-instruct           qwen/qwen3-coder-480b-a35...   N/A        active  
+119   qwen/qwen3-next-80b-a3b-instruct              qwen/qwen3-next-80b-a3b-i...   N/A        active  
+120   qwen/qwen3-next-80b-a3b-thinking              qwen/qwen3-next-80b-a3b-t...   N/A        active  
+121   qwen/qwen3.5-122b-a10b                        qwen/qwen3.5-122b-a10b         N/A        active  
+122   qwen/qwen3.5-397b-a17b                        qwen/qwen3.5-397b-a17b         N/A        active  
+123   sarvamai/sarvam-m                             sarvamai/sarvam-m              N/A        active  
+124   snowflake/arctic-embed-l                      snowflake/arctic-embed-l       N/A        active  
+125   stepfun-ai/step-3.5-flash                     stepfun-ai/step-3.5-flash      N/A        active  
+126   stockmark/stockmark-2-100b-instruct           stockmark/stockmark-2-100...   N/A        active  
+127   upstage/solar-10.7b-instruct                  upstage/solar-10.7b-instruct   N/A        active  
+128   writer/palmyra-creative-122b                  writer/palmyra-creative-122b   N/A        active  
+129   writer/palmyra-fin-70b-32k                    writer/palmyra-fin-70b-32k     N/A        active  
+130   writer/palmyra-med-70b                        writer/palmyra-med-70b         N/A        active  
+131   writer/palmyra-med-70b-32k                    writer/palmyra-med-70b-32k     N/A        active  
+132   z-ai/glm-5.1                                  z-ai/glm-5.1                   N/A        active  
+133   z-ai/glm4.7                                   z-ai/glm4.7                    N/A        active  
+134   z-ai/glm5                                     z-ai/glm5                      N/A        active  
+135   zyphra/zamba2-7b-instruct                     zyphra/zamba2-7b-instruct      N/A        active  
+
+====================================================================================================
+详细说明：
+- 状态 'active' 表示模型可用。
+- 上下文长度以 tokens 为单位。
+- 价格信息需参考 NVIDIA NGC 目录。
+
+================================================================================
+  测试结论：
+  - 所有列出的模型均支持通过 NVIDIA API 调用。
+  - 推荐使用 qwen/qwen3.5-122b-a10b 作为主模型（已配置）。
+  - 建议定期更新模型列表以获取最新可用模型。
+================================================================================
